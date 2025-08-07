@@ -2,6 +2,11 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Setup ENV Variable
+
+REACT_APP_API_KEY=
+REACT_APP_API_HOST=sky-scrapper.p.rapidapi.com
+
 ## Available Scripts
 
 In the project directory, you can run:
